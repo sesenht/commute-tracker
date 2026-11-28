@@ -1,7 +1,7 @@
 # Commute time report
 
-- Samples: **5,438** across **88** days (2026-08-31 to 2026-11-28)
-- Generated 2026-11-28 11:00 AM Pacific; all times below are Pacific local.
+- Samples: **5,440** across **88** days (2026-08-31 to 2026-11-28)
+- Generated 2026-11-28 2:00 PM Pacific; all times below are Pacific local.
 - Cells show the **median** drive time in minutes; `-` means no sample yet.
 - Cells marked ° rest on a single sample -- one reading, not a median. Treat them as provisional until that weekday recurs.
 
@@ -57,7 +57,7 @@
 
 | Time | Monday | Tuesday | Wednesday | Thursday | Friday | Saturday | Sunday |
 |---|---|---|---|---|---|---|---|
-| 2:00 PM | 68 | 73 | 76 | 77 | 81 | 62 | 52 |
+| 2:00 PM | 68 | 73 | 76 | 77 | 81 | 61 | 52 |
 | 2:15 PM | 72 | 77 | 82 | 82 | 86 | 62 | 53 |
 | 2:30 PM | 78 | 83 | 86 | 87 | 91 | 62 | 53 |
 | 2:45 PM | 81 | 87 | 90 | 90 | 94 | 62 | 52 |

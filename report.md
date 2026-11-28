@@ -1,7 +1,7 @@
 # Commute time report
 
-- Samples: **5,450** across **88** days (2026-08-31 to 2026-11-28)
-- Generated 2026-11-28 3:16 PM Pacific; all times below are Pacific local.
+- Samples: **5,452** across **88** days (2026-08-31 to 2026-11-28)
+- Generated 2026-11-28 3:31 PM Pacific; all times below are Pacific local.
 - Cells show the **median** drive time in minutes; `-` means no sample yet.
 - Cells marked ° rest on a single sample -- one reading, not a median. Treat them as provisional until that weekday recurs.
 
@@ -167,5 +167,5 @@ Weekdays only; the heatmaps above include weekends.
 |---|---|---|---|---|
 | Morning - home to office | home1 | 66 min | Sunday (46 min) | Tuesday (82 min) |
 | Morning - home to office | home2 | 48 min | Sunday (40 min) | Tuesday (54 min) |
-| Afternoon - office to home | home1 | 85 min | Sunday (52 min) | Thursday (94 min) |
+| Afternoon - office to home | home1 | 84 min | Sunday (52 min) | Thursday (94 min) |
 | Afternoon - office to home | home2 | 52 min | Sunday (46 min) | Tuesday (61 min) |

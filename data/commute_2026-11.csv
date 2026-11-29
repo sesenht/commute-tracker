@@ -1803,3 +1803,5 @@ sampled_at_utc,local_date,local_time,weekday,slot,period,direction,home,duration
 2026-11-29T17:45:59Z,2026-11-29,09:45,Sunday,09:45,morning,home_to_office,home2,2459,41.0,2471,62132,0.995,ok,
 2026-11-29T18:00:58Z,2026-11-29,10:00,Sunday,10:00,morning,home_to_office,home1,2906,48.4,2916,69357,0.997,ok,
 2026-11-29T18:00:58Z,2026-11-29,10:00,Sunday,10:00,morning,home_to_office,home2,2486,41.4,2490,62132,0.998,ok,
+2026-11-29T18:15:59Z,2026-11-29,10:15,Sunday,10:15,morning,home_to_office,home1,2930,48.8,2951,69293,0.993,ok,
+2026-11-29T18:15:59Z,2026-11-29,10:15,Sunday,10:15,morning,home_to_office,home2,2495,41.6,2504,62132,0.996,ok,
